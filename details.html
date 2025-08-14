@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Transfer - Sequence</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="transfer-page">
+        <!-- Browser Header -->
+        <div class="browser-header">
+            <div class="browser-controls">
+                <div class="traffic-lights">
+                    <div class="traffic-light red"></div>
+                    <div class="traffic-light yellow"></div>
+                    <div class="traffic-light green"></div>
+                </div>
+                <div class="nav-controls">
+                    <span class="nav-arrow">←</span>
+                    <span class="nav-arrow">→</span>
+                </div>
+            </div>
+            <div class="address-bar">
+                <div class="url">🔒 sequence.io</div>
+            </div>
+            <div class="browser-options">
+                <div class="option-box"></div>
+                <div class="option-box"></div>
+                <div class="option-box"></div>
+                <div class="option-box"></div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="transfer-content">
+            <div class="transfer-card">
+                <!-- Header -->
+                <div class="transfer-header">
+                    <div class="logo-section">
+                        <div class="sequence-logo"></div>
+                        <span class="sequence-text">Sequence</span>
+                    </div>
+                    <div class="close-btn">×</div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-section">
+                    <div class="progress-labels">
+                        <span class="progress-label active">Amount</span>
+                        <span class="progress-label">Recipient</span>
+                        <span class="progress-label">Review</span>
+                        <span class="progress-label">Pay</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-step active"></div>
+                        <div class="progress-line"></div>
+                        <div class="progress-step"></div>
+                        <div class="progress-line"></div>
+                        <div class="progress-step"></div>
+                        <div class="progress-line"></div>
+                        <div class="progress-step"></div>
+                    </div>
+                </div>
+
+                <!-- You Send Section -->
+                <div class="transfer-section">
+                    <h2>You send exactly</h2>
+                    <div class="amount-section">
+                        <span class="amount">€5000</span>
+                        <div class="currency-selector">
+                            <div class="currency-flag eu"></div>
+                            <span>EUR</span>
+                            <span class="dropdown-arrow">▼</span>
+                        </div>
+                    </div>
+
+                    <!-- Fee Breakdown -->
+                    <div class="fee-breakdown">
+                        <div class="fee-item">
+                            <span>+ Wire transfer fee</span>
+                            <span>3.59 USD</span>
+                        </div>
+                        <div class="fee-item">
+                            <span>+ Total fees</span>
+                            <span>32,410.89 USD</span>
+                        </div>
+                        <div class="fee-item">
+                            <span>= Total fees</span>
+                            <span>32,414.41 USD (0.329%)</span>
+                        </div>
+                        <div class="fee-item highlight">
+                            <span>= Total amount we'll convert</span>
+                            <span>4,968.51 USD</span>
+                        </div>
+                        <div class="fee-item">
+                            <span>✕ Exchange rate (not guaranteed)</span>
+                            <span>0.927800</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recipient Gets Section -->
+                <div class="transfer-section">
+                    <h2>Recipient gets</h2>
+                    <div class="amount-section">
+                        <span class="amount">$5,357.96</span>
+                        <div class="currency-selector">
+                            <div class="currency-flag us"></div>
+                            <span>USD</span>
+                            <span class="dropdown-arrow">▼</span>
+                        </div>
+                    </div>
+                    <p class="arrival-time">Should arrive <strong>by Wednesday</strong></p>
+                </div>
+
+                <!-- Continue Button -->
+                <button class="continue-btn">
+                    📄 Continue
+                </button>
+
+                <!-- Disclaimer -->
+                <p class="disclaimer">
+                    We can only send USD directly to your recipient's bank account. We can't send For Further Credit (FFC) payments.
+                </p>
+
+                <!-- Back Link -->
+                <div class="back-section">
+                    <a href="index.html" class="back-link">← Back to Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

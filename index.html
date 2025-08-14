@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Balance Header -->
+        <div class="balance-header">
+            <div class="balance-container">
+                <div class="balance-content">
+                    <div class="balance-info">
+                        <h1 class="balance-title">Total Balance</h1>
+                        <div class="balance-amount">€320,845.20</div>
+                        <div class="balance-change positive">+18.01% from last month</div>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="action-btn primary">
+                            <span class="btn-icon">+</span>
+                            Add
+                        </button>
+                        <button class="action-btn secondary">
+                            <span class="btn-icon">↗</span>
+                            Send
+                        </button>
+                        <button class="action-btn secondary">
+                            <span class="btn-icon">↓</span>
+                            Request
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Cash Flow Section -->
+            <div class="cash-flow-section">
+                <div class="section-header">
+                    <h2>Cash Flow</h2>
+                    <select class="time-selector">
+                        <option>This Year</option>
+                        <option>Last Year</option>
+                    </select>
+                </div>
+                
+                <div class="cash-flow-grid">
+                    <div class="cash-flow-chart">
+                        <canvas id="cashFlowChart"></canvas>
+                    </div>
+                    <div class="cash-flow-stats">
+                        <div class="stat-card income">
+                            <div class="stat-icon">↗</div>
+                            <div class="stat-info">
+                                <div class="stat-label">Income</div>
+                                <div class="stat-value">€46,540.00</div>
+                                <div class="stat-change positive">+12.5%</div>
+                            </div>
+                        </div>
+                        <div class="stat-card expense">
+                            <div class="stat-icon">↙</div>
+                            <div class="stat-info">
+                                <div class="stat-label">Expense</div>
+                                <div class="stat-value">€32,140.00</div>
+                                <div class="stat-change negative">-8.2%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Account Summary -->
+            <div class="account-summary">
+                <h2>Account Summary</h2>
+                <div class="account-cards">
+                    <div class="account-card">
+                        <div class="account-header">
+                            <div class="account-icon business"></div>
+                            <div class="account-menu">⋯</div>
+                        </div>
+                        <div class="account-name">Business</div>
+                        <div class="account-balance">€125,340.20</div>
+                        <div class="account-change positive">+2.5% vs last month</div>
+                    </div>
+                    <div class="account-card">
+                        <div class="account-header">
+                            <div class="account-icon savings"></div>
+                            <div class="account-menu">⋯</div>
+                        </div>
+                        <div class="account-name">Total Saving</div>
+                        <div class="account-balance">€89,540.50</div>
+                        <div class="account-change positive">+8.1% vs last month</div>
+                    </div>
+                    <div class="account-card">
+                        <div class="account-header">
+                            <div class="account-icon tax"></div>
+                            <div class="account-menu">⋯</div>
+                        </div>
+                        <div class="account-name">Tax Reserve</div>
+                        <div class="account-balance">€45,964.50</div>
+                        <div class="account-change negative">-1.2% vs last month</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row -->
+            <div class="bottom-row">
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <div class="section-header">
+                        <h2>Recent Activity</h2>
+                        <a href="details.html" class="view-all">View All</a>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon credit-card"></div>
+                            <div class="activity-info">
+                                <div class="activity-name">Theo Lawrence</div>
+                                <div class="activity-type">Credit Card</div>
+                            </div>
+                            <div class="activity-amount negative">-€2,440.00</div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon bank"></div>
+                            <div class="activity-info">
+                                <div class="activity-name">Amy March</div>
+                                <div class="activity-type">Bank Transfer</div>
+                            </div>
+                            <div class="activity-amount positive">+€1,240.00</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- My Cards -->
+                <div class="my-cards">
+                    <div class="section-header">
+                        <h2>My Cards</h2>
+                        <div class="card-menu">⋯</div>
+                    </div>
+                    
+                    <div class="credit-card">
+                        <div class="card-background">
+                            <div class="card-pattern"></div>
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <div class="card-brand">VISA</div>
+                                    <div class="card-icon">💳</div>
+                                </div>
+                                <div class="card-number">•••• •••• •••• 2104</div>
+                                <div class="card-balance-section">
+                                    <div class="card-balance-label">Balance</div>
+                                    <div class="card-balance">€4,540.20</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="add-card-btn">
+                        <span class="add-icon">+</span>
+                        Add Card
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
